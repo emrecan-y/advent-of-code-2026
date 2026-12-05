@@ -1,5 +1,5 @@
 SHELL := /usr/bin/sh
-DAY=00
+DAY=05
 
 .PHONY: run
 run:
